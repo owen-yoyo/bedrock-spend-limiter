@@ -1,0 +1,23 @@
+{
+  "name": "bedrock-spend-limiter",
+  "version": "1.0.0",
+  "description": "Per-user Bedrock spend limiter — restricts AI usage when configurable thresholds are reached",
+  "scripts": {
+    "build": "tsc",
+    "synth": "cdk synth",
+    "deploy": "cdk deploy --profile YoyoGroupSuperAdmin-058264502468",
+    "destroy": "cdk destroy --profile YoyoGroupSuperAdmin-058264502468",
+    "diff": "cdk diff --profile YoyoGroupSuperAdmin-058264502468"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.150.0",
+    "constructs": "10.3.0"
+  },
+  "devDependencies": {
+    "typescript": "5.5.4",
+    "aws-cdk": "2.150.0",
+    "esbuild": "0.21.5",
+    "ts-node": "10.9.2",
+    "@types/node": "20.14.10"
+  }
+}
